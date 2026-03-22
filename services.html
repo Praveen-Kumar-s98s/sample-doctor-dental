@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services — Elite Dental | Painless Treatments, Personalized Care</title>
+    <meta name="description"
+        content="Explore Elite Dental's comprehensive services: root canals, teeth whitening, implants, braces, veneers, and more. Transparent pricing & painless treatments.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="services.css">
+</head>
+
+<body>
+
+    <!-- ============ FLOATING BACKGROUND SHAPES ============ -->
+    <div class="bg-shapes" aria-hidden="true">
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        <div class="bg-shape shape-3"></div>
+        <div class="bg-shape shape-4"></div>
+
+        <svg class="floating-tooth tooth-1" viewBox="0 0 80 100" fill="none"><path d="M40 5C30 5 22 12 20 18C18 24 16 35 20 50C24 65 32 80 40 85C48 80 56 65 60 50C64 35 62 24 60 18C58 12 50 5 40 5Z" fill="#D4AF37" opacity="0.2"/></svg>
+        <svg class="floating-tooth tooth-2" viewBox="0 0 80 100" fill="none"><path d="M40 5C30 5 22 12 20 18C18 24 16 35 20 50C24 65 32 80 40 85C48 80 56 65 60 50C64 35 62 24 60 18C58 12 50 5 40 5Z" fill="#FFC8A2" opacity="0.18"/></svg>
+        <svg class="floating-tooth tooth-3" viewBox="0 0 80 100" fill="none"><path d="M40 5C30 5 22 12 20 18C18 24 16 35 20 50C24 65 32 80 40 85C48 80 56 65 60 50C64 35 62 24 60 18C58 12 50 5 40 5Z" fill="#D4AF37" opacity="0.15"/></svg>
+    </div>
+
+    <!-- ============ NAVIGATION ============ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" id="logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none"><path d="M20 4C16 4 13 7 12 10C11 13 10 18 12 24C14 30 17 35 20 36C23 35 26 30 28 24C30 18 29 13 28 10C27 7 24 4 20 4Z" fill="#6B2D3F"/><path d="M20 4C18 4 15.5 6 14.5 8.5C16 7 18 6.5 20 7C22 6.5 24 7 25.5 8.5C24.5 6 22 4 20 4Z" fill="#D4AF37" opacity="0.6"/></svg>
+                <span class="logo-text">ELITE <span class="logo-dental">DENTAL</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link active">Services</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="index.html#contact" class="btn-book-nav" id="btnBookNav">Book Now</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============ SERVICES HERO ============ -->
+    <section class="services-hero" id="services-hero">
+        <div class="section-container">
+            <div class="services-hero-content reveal">
+                <div class="hero-badge">
+                    <span class="badge-icon"></span>
+                    <span class="badge-text">OUR SERVICES</span>
+                </div>
+                <h1 class="services-hero-heading">
+                    <span class="gradient-text-animated">Painless Treatments,</span><br>
+                    Expert <span class="gold-highlight">Dentistry</span>
+                </h1>
+                <p class="services-hero-sub">Comprehensive dental solutions with transparent pricing and painless procedures</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FILTER TABS ============ -->
+    <section class="filter-section" id="filter">
+        <div class="section-container">
+            <div class="filter-tabs" id="filterTabs">
+                <button class="filter-tab active" data-filter="all">All Services</button>
+                <button class="filter-tab" data-filter="general">General</button>
+                <button class="filter-tab" data-filter="cosmetic">Cosmetic</button>
+                <button class="filter-tab" data-filter="restorative">Restorative</button>
+                <button class="filter-tab" data-filter="orthodontics">Orthodontics</button>
+                <div class="filter-indicator" id="filterIndicator"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SERVICE CARDS GRID ============ -->
+    <section class="services-grid-section" id="services-grid">
+        <div class="section-container">
+            <div class="services-flip-grid" id="servicesGrid">
+
+                <div class="flip-service-card" data-category="general" id="svcRootCanal">
+                    <div class="flip-service-inner">
+                        <div class="flip-service-front">
+                            <div class="svc-icon-wrap">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5" width="32" height="32"><path d="M12 2C9.5 2 7.5 4 7 6C6.5 8 6 11 7 15C8 19 10 22 12 23C14 22 16 19 17 15C18 11 17.5 8 17 6C16.5 4 14.5 2 12 2Z"/></svg>
+                            </div>
+                            <h3>Root Canal Treatment</h3>
+                            <p>Save your natural tooth with our painless root canal therapy using advanced techniques.</p>
+                            <span class="flip-hint">Click to see pricing →</span>
+                        </div>
+                        <div class="flip-service-back">
+                            <div class="price-tag">₹3,000 – ₹5,000</div>
+                            <div class="svc-details">
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M12 2v2M20 5l-1.5 1.5M19 13h2M4 5l1.5 1.5M5 13H3"/></svg></span> 2 Visits</div>
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span> 98% Success Rate</div>
+                            </div>
+                            <div class="svc-offer-badge">10% OFF First Visit</div>
+                            <a href="index.html#contact" class="btn btn-primary svc-book-btn">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-service-card" data-category="cosmetic" id="svcWhitening">
+                    <div class="flip-service-inner">
+                        <div class="flip-service-front">
+                            <div class="svc-icon-wrap">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5" width="32" height="32"><path d="M12 3L14.5 8.5L20.5 9.3L16.2 13.4L17.3 19.3L12 16.5L6.7 19.3L7.8 13.4L3.5 9.3L9.5 8.5L12 3Z"/></svg>
+                            </div>
+                            <h3>Teeth Whitening</h3>
+                            <p>Professional whitening for a brighter, more confident smile in just one session.</p>
+                            <span class="flip-hint">Click to see pricing →</span>
+                        </div>
+                        <div class="flip-service-back">
+                            <div class="price-tag">₹8,000</div>
+                            <div class="svc-details">
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M12 2v2M20 5l-1.5 1.5M19 13h2M4 5l1.5 1.5M5 13H3"/></svg></span> 1 Session</div>
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg></span> Up to 8 Shades Whiter</div>
+                            </div>
+                            <div class="svc-offer-badge">Popular Choice</div>
+                            <a href="index.html#contact" class="btn btn-primary svc-book-btn">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-service-card" data-category="restorative" id="svcImplants">
+                    <div class="flip-service-inner">
+                        <div class="flip-service-front">
+                            <div class="svc-icon-wrap">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5" width="32" height="32"><rect x="9" y="2" width="6" height="8" rx="1"/><line x1="12" y1="10" x2="12" y2="22"/><line x1="9" y1="14" x2="15" y2="14"/></svg>
+                            </div>
+                            <h3>Dental Implants</h3>
+                            <p>Permanent, natural-looking tooth replacement with titanium implant technology.</p>
+                            <span class="flip-hint">Click to see pricing →</span>
+                        </div>
+                        <div class="flip-service-back">
+                            <div class="price-tag">₹25,000</div>
+                            <div class="svc-details">
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M12 2v2M20 5l-1.5 1.5M19 13h2M4 5l1.5 1.5M5 13H3"/></svg></span> 3–4 Visits</div>
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span> Lifetime Warranty</div>
+                            </div>
+                            <div class="svc-offer-badge">Premium Treatment</div>
+                            <a href="index.html#contact" class="btn btn-primary svc-book-btn">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-service-card" data-category="orthodontics" id="svcBraces">
+                    <div class="flip-service-inner">
+                        <div class="flip-service-front">
+                            <div class="svc-icon-wrap">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5" width="32" height="32"><rect x="3" y="10" width="18" height="4" rx="2"/><circle cx="8" cy="12" r="1.5"/><circle cx="16" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/></svg>
+                            </div>
+                            <h3>Braces & Aligners</h3>
+                            <p>Traditional braces and invisible aligners for perfectly aligned teeth.</p>
+                            <span class="flip-hint">Click to see pricing →</span>
+                        </div>
+                        <div class="flip-service-back">
+                            <div class="price-tag">₹25,000 – ₹40,000</div>
+                            <div class="svc-details">
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M12 2v2M20 5l-1.5 1.5M19 13h2M4 5l1.5 1.5M5 13H3"/></svg></span> 12–24 Months</div>
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M9 14h6"/><path d="M9 18h6"/><path d="M9 10h6"/></svg></span> Free Consultation</div>
+                            </div>
+                            <div class="svc-offer-badge">EMI Available</div>
+                            <a href="index.html#contact" class="btn btn-primary svc-book-btn">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-service-card" data-category="restorative" id="svcCrowns">
+                    <div class="flip-service-inner">
+                        <div class="flip-service-front">
+                            <div class="svc-icon-wrap">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5" width="32" height="32"><path d="M3 17l4-8 3 5 4-10 3 6 4-5"/><path d="M3 17h18v3H3z"/></svg>
+                            </div>
+                            <h3>Crowns & Bridges</h3>
+                            <p>Custom-made restorations for damaged or missing teeth using premium materials.</p>
+                            <span class="flip-hint">Click to see pricing →</span>
+                        </div>
+                        <div class="flip-service-back">
+                            <div class="price-tag">₹8,000 – ₹15,000</div>
+                            <div class="svc-details">
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M12 2v2M20 5l-1.5 1.5M19 13h2M4 5l1.5 1.5M5 13H3"/></svg></span> 2 Visits</div>
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/></svg></span> Same-Day CAD/CAM</div>
+                            </div>
+                            <div class="svc-offer-badge">Best Seller</div>
+                            <a href="index.html#contact" class="btn btn-primary svc-book-btn">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-service-card" data-category="cosmetic" id="svcVeneers">
+                    <div class="flip-service-inner">
+                        <div class="flip-service-front">
+                            <div class="svc-icon-wrap">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5" width="32" height="32"><path d="M8 14s1.5 2 4 2 4-2 4-2"/><circle cx="12" cy="12" r="10"/></svg>
+                            </div>
+                            <h3>Veneers</h3>
+                            <p>Ultra-thin porcelain shells for a flawless, celebrity-worthy smile transformation.</p>
+                            <span class="flip-hint">Click to see pricing →</span>
+                        </div>
+                        <div class="flip-service-back">
+                            <div class="price-tag">₹12,000 – ₹20,000</div>
+                            <div class="svc-details">
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M12 2v2M20 5l-1.5 1.5M19 13h2M4 5l1.5 1.5M5 13H3"/></svg></span> 2 Visits</div>
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13"/><path d="M13 3l3 6-4 13"/></svg></span> Premium Porcelain</div>
+                            </div>
+                            <div class="svc-offer-badge">Hollywood Smile</div>
+                            <a href="index.html#contact" class="btn btn-primary svc-book-btn">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-service-card" data-category="general" id="svcScaling">
+                    <div class="flip-service-inner">
+                        <div class="flip-service-front">
+                            <div class="svc-icon-wrap">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5" width="32" height="32"><path d="M7 21l3-9 4 4 3-9"/><circle cx="12" cy="4" r="2"/></svg>
+                            </div>
+                            <h3>Scaling & Polishing</h3>
+                            <p>Professional deep cleaning to remove tartar, plaque, and surface stains.</p>
+                            <span class="flip-hint">Click to see pricing →</span>
+                        </div>
+                        <div class="flip-service-back">
+                            <div class="price-tag">₹1,000</div>
+                            <div class="svc-details">
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M12 2v2M20 5l-1.5 1.5M19 13h2M4 5l1.5 1.5M5 13H3"/></svg></span> 1 Session</div>
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></span> Recommended Every 6 Months</div>
+                            </div>
+                            <div class="svc-offer-badge">Most Affordable</div>
+                            <a href="index.html#contact" class="btn btn-primary svc-book-btn">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flip-service-card" data-category="general" id="svcWisdom">
+                    <div class="flip-service-inner">
+                        <div class="flip-service-front">
+                            <div class="svc-icon-wrap">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.5" width="32" height="32"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                            </div>
+                            <h3>Wisdom Tooth Removal</h3>
+                            <p>Safe, painless extraction of wisdom teeth with minimal recovery time.</p>
+                            <span class="flip-hint">Click to see pricing →</span>
+                        </div>
+                        <div class="flip-service-back">
+                            <div class="price-tag">₹2,000 – ₹5,000</div>
+                            <div class="svc-details">
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M12 2v2M20 5l-1.5 1.5M19 13h2M4 5l1.5 1.5M5 13H3"/></svg></span> 1 Visit</div>
+                                <div class="svc-detail-row"><span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.5 20.5l-6-6a4.95 4.95 0 1 1 7-7l6 6a4.95 4.95 0 1 1-7 7Z"/><line x1="8.5" y1="8.5" x2="15.5" y2="15.5"/></svg></span> Painless Procedure</div>
+                            </div>
+                            <div class="svc-offer-badge">Quick Recovery</div>
+                            <a href="index.html#contact" class="btn btn-primary svc-book-btn">Book Now →</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ BEFORE & AFTER SLIDER ============ -->
+    <section class="ba-section" id="before-after">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <h2 class="section-title gradient-text-animated">Before & After</h2>
+                <p class="section-subtitle">See the transformations our patients have experienced</p>
+            </div>
+
+            <div class="ba-grid">
+                <div class="ba-slider-card reveal" id="baSlider1">
+                    <div class="ba-label-before">Before</div>
+                    <div class="ba-label-after">After</div>
+                    <div class="ba-before" style="background: linear-gradient(135deg, #c9b896, #a89070);">
+                        <div class="ba-placeholder"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6c-2-2-5-2-7 0a5.15 5.15 0 0 0-1 6.5c1 1.5 2 3.5 2 5.5v2a1 1 0 0 0 1 1h2.5a.5.5 0 0 0 .5-.5V17a2 2 0 0 1 4 0v3.5a.5.5 0 0 0 .5.5H17a1 1 0 0 0 1-1v-2c0-2 1-4 2-5.5a5.15 5.15 0 0 0-1-6.5c-2-2-5-2-7 0z"/></svg> Before Whitening</div>
+                    </div>
+                    <div class="ba-after" style="background: linear-gradient(135deg, #f5f0e8, #fffaf2);">
+                        <div class="ba-placeholder" style="color: var(--burgundy);"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg> After Whitening</div>
+                    </div>
+                    <div class="ba-handle">
+                        <div class="ba-handle-line"></div>
+                        <div class="ba-handle-circle">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M8 4l-6 8 6 8M16 4l6 8-6 8"/></svg>
+                        </div>
+                        <div class="ba-handle-line"></div>
+                    </div>
+                </div>
+
+                <div class="ba-slider-card reveal" id="baSlider2">
+                    <div class="ba-label-before">Before</div>
+                    <div class="ba-label-after">After</div>
+                    <div class="ba-before" style="background: linear-gradient(135deg, #b89878, #9a8060);">
+                        <div class="ba-placeholder"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6c-2-2-5-2-7 0a5.15 5.15 0 0 0-1 6.5c1 1.5 2 3.5 2 5.5v2a1 1 0 0 0 1 1h2.5a.5.5 0 0 0 .5-.5V17a2 2 0 0 1 4 0v3.5a.5.5 0 0 0 .5.5H17a1 1 0 0 0 1-1v-2c0-2 1-4 2-5.5a5.15 5.15 0 0 0-1-6.5c-2-2-5-2-7 0z"/></svg> Before Implant</div>
+                    </div>
+                    <div class="ba-after" style="background: linear-gradient(135deg, #f0ebe3, #faf5ed);">
+                        <div class="ba-placeholder" style="color: var(--burgundy);"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg> After Implant</div>
+                    </div>
+                    <div class="ba-handle">
+                        <div class="ba-handle-line"></div>
+                        <div class="ba-handle-circle">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M8 4l-6 8 6 8M16 4l6 8-6 8"/></svg>
+                        </div>
+                        <div class="ba-handle-line"></div>
+                    </div>
+                </div>
+
+                <div class="ba-slider-card reveal" id="baSlider3">
+                    <div class="ba-label-before">Before</div>
+                    <div class="ba-label-after">After</div>
+                    <div class="ba-before" style="background: linear-gradient(135deg, #c0a888, #a89068);">
+                        <div class="ba-placeholder"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6c-2-2-5-2-7 0a5.15 5.15 0 0 0-1 6.5c1 1.5 2 3.5 2 5.5v2a1 1 0 0 0 1 1h2.5a.5.5 0 0 0 .5-.5V17a2 2 0 0 1 4 0v3.5a.5.5 0 0 0 .5.5H17a1 1 0 0 0 1-1v-2c0-2 1-4 2-5.5a5.15 5.15 0 0 0-1-6.5c-2-2-5-2-7 0z"/></svg> Before Veneers</div>
+                    </div>
+                    <div class="ba-after" style="background: linear-gradient(135deg, #f2ede5, #fcf7ef);">
+                        <div class="ba-placeholder" style="color: var(--burgundy);"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg> After Veneers</div>
+                    </div>
+                    <div class="ba-handle">
+                        <div class="ba-handle-line"></div>
+                        <div class="ba-handle-circle">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M8 4l-6 8 6 8M16 4l6 8-6 8"/></svg>
+                        </div>
+                        <div class="ba-handle-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ TREATMENT PROCESS TIMELINE ============ -->
+    <section class="process-section" id="process">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <h2 class="section-title gradient-text-animated">Treatment Process</h2>
+                <p class="section-subtitle">Understand your journey from consultation to completion</p>
+            </div>
+
+            <div class="process-select-wrap reveal">
+                <label for="processSelect">Select Treatment:</label>
+                <select id="processSelect" class="process-select">
+                    <option value="rootcanal">Root Canal</option>
+                    <option value="implant">Dental Implant</option>
+                    <option value="whitening">Teeth Whitening</option>
+                    <option value="braces">Braces</option>
+                </select>
+            </div>
+
+            <div class="process-timeline" id="processTimeline">
+                <!-- JS will populate steps -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FAQ ACCORDION ============ -->
+    <section class="faq-section" id="faq">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <h2 class="section-title gradient-text-animated">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Answers to the most common dental care questions</p>
+            </div>
+
+            <div class="faq-list" id="faqList">
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>Is the root canal treatment painful?</span>
+                        <div class="faq-icon"><span class="faq-plus"></span></div>
+                    </button>
+                    <div class="faq-answer"><p>No! With modern anesthesia and our advanced techniques, root canal treatment is virtually painless. Most patients report feeling comfortable throughout the procedure and are surprised at how easy it was.</p></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>How long does teeth whitening last?</span>
+                        <div class="faq-icon"><span class="faq-plus"></span></div>
+                    </button>
+                    <div class="faq-answer"><p>Professional teeth whitening results typically last 6-12 months, depending on your diet and oral hygiene habits. We provide an aftercare kit to help maintain your bright smile.</p></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>Do you accept dental insurance?</span>
+                        <div class="faq-icon"><span class="faq-plus"></span></div>
+                    </button>
+                    <div class="faq-answer"><p>Yes, we accept most major dental insurance plans. Please contact our front desk to verify your specific plan. We also offer flexible EMI payment options for treatments not covered by insurance.</p></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>How often should I visit the dentist?</span>
+                        <div class="faq-icon"><span class="faq-plus"></span></div>
+                    </button>
+                    <div class="faq-answer"><p>We recommend visiting every 6 months for a routine checkup and professional cleaning. However, if you have specific dental issues, more frequent visits may be necessary.</p></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>What is the recovery time for dental implants?</span>
+                        <div class="faq-icon"><span class="faq-plus"></span></div>
+                    </button>
+                    <div class="faq-answer"><p>The implant process takes 3-6 months total, but most patients can return to normal activities within 1-2 days after surgery. The healing phase allows the implant to fuse with your jawbone for maximum strength.</p></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>Are braces only for children?</span>
+                        <div class="faq-icon"><span class="faq-plus"></span></div>
+                    </button>
+                    <div class="faq-answer"><p>Absolutely not! We treat patients of all ages. In fact, adult orthodontics has become increasingly popular. We offer invisible aligners that are discreet and comfortable for adult patients.</p></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>What aftercare is needed post-treatment?</span>
+                        <div class="faq-icon"><span class="faq-plus"></span></div>
+                    </button>
+                    <div class="faq-answer"><p>Each treatment has specific aftercare instructions that we provide in detail. Generally, maintain good oral hygiene, avoid hard foods for a few days post-procedure, and attend all follow-up appointments.</p></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>Do you offer emergency dental services?</span>
+                        <div class="faq-icon"><span class="faq-plus"></span></div>
+                    </button>
+                    <div class="faq-answer"><p>Yes! We provide 24/7 emergency dental care. Call our emergency hotline anytime for immediate assistance with dental pain, broken teeth, knocked-out teeth, or any urgent dental issue.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PRICE COMPARISON TABLE ============ -->
+    <section class="compare-section" id="compare">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <h2 class="section-title gradient-text-animated">Compare Our Packages</h2>
+                <p class="section-subtitle">Choose the plan that best suits your needs</p>
+            </div>
+
+            <div class="compare-table-wrap reveal">
+                <table class="compare-table">
+                    <thead>
+                        <tr>
+                            <th>Features</th>
+                            <th>General Plan</th>
+                            <th class="premium-col">Premium Plan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Initial Consultation</td>
+                            <td>✓ Free</td>
+                            <td class="premium-col">✓ Free</td>
+                        </tr>
+                        <tr>
+                            <td>Digital X-Rays</td>
+                            <td>✓ Included</td>
+                            <td class="premium-col">✓ Included</td>
+                        </tr>
+                        <tr>
+                            <td>Material Quality</td>
+                            <td>Standard</td>
+                            <td class="premium-col">✓ Premium Imported</td>
+                        </tr>
+                        <tr>
+                            <td>Follow-Up Visits</td>
+                            <td>1 Visit</td>
+                            <td class="premium-col">✓ Unlimited (6 months)</td>
+                        </tr>
+                        <tr>
+                            <td>Warranty</td>
+                            <td>1 Year</td>
+                            <td class="premium-col">✓ 5 Years</td>
+                        </tr>
+                        <tr>
+                            <td>Emergency Support</td>
+                            <td>Business Hours</td>
+                            <td class="premium-col">✓ 24/7 Priority</td>
+                        </tr>
+                        <tr>
+                            <td>Aftercare Kit</td>
+                            <td>—</td>
+                            <td class="premium-col">✓ Included</td>
+                        </tr>
+                        <tr>
+                            <td>Priority Scheduling</td>
+                            <td>—</td>
+                            <td class="premium-col">✓ Same-Day Available</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CTA SECTION ============ -->
+    <section class="cta-section" id="cta">
+        <div class="section-container">
+            <div class="cta-box reveal">
+                <div class="cta-floating-el el-1"></div>
+                <div class="cta-floating-el el-2"></div>
+                <h2 class="cta-heading">Not Sure Which Treatment?</h2>
+                <p class="cta-desc">Book a free consultation and let our experts recommend the perfect treatment for you.</p>
+                <div class="cta-btns">
+                    <a href="index.html#contact" class="btn btn-primary cta-btn">
+                        <span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span> Book Free Consultation <span class="btn-arrow">→</span>
+                    </a>
+                    <a href="tel:+919876543210" class="btn btn-secondary">
+                        <span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span> Call Us Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ BOOKING MODAL ============ -->
+    <div class="booking-modal" id="bookingModal">
+        <div class="booking-modal-backdrop"></div>
+        <div class="booking-modal-content">
+            <button class="booking-modal-close" id="bookingModalClose">✕</button>
+            <h2 class="booking-modal-title">Book Appointment</h2>
+            <div class="booking-steps">
+                <div class="booking-step active" data-step="1">
+                    <span class="step-num">1</span>
+                    <span>Service</span>
+                </div>
+                <div class="booking-step" data-step="2">
+                    <span class="step-num">2</span>
+                    <span>Date</span>
+                </div>
+                <div class="booking-step" data-step="3">
+                    <span class="step-num">3</span>
+                    <span>Time</span>
+                </div>
+                <div class="booking-step" data-step="4">
+                    <span class="step-num">4</span>
+                    <span>Details</span>
+                </div>
+            </div>
+            <div class="booking-form">
+                <div class="booking-form-step active" id="bookStep1">
+                    <div class="form-group">
+                        <label>Select Service</label>
+                        <select class="form-input" id="bookService">
+                            <option>Root Canal Treatment</option>
+                            <option>Teeth Whitening</option>
+                            <option>Dental Implants</option>
+                            <option>Braces & Aligners</option>
+                            <option>Crowns & Bridges</option>
+                            <option>Veneers</option>
+                            <option>Scaling & Polishing</option>
+                            <option>Wisdom Tooth Removal</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary booking-next" data-next="2">Next →</button>
+                </div>
+                <div class="booking-form-step" id="bookStep2">
+                    <div class="form-group">
+                        <label>Preferred Date</label>
+                        <input type="date" class="form-input" id="bookDate">
+                    </div>
+                    <button class="btn btn-primary booking-next" data-next="3">Next →</button>
+                </div>
+                <div class="booking-form-step" id="bookStep3">
+                    <div class="form-group">
+                        <label>Preferred Time</label>
+                        <select class="form-input" id="bookTime">
+                            <option>10:00 AM</option>
+                            <option>11:00 AM</option>
+                            <option>12:00 PM</option>
+                            <option>1:00 PM</option>
+                            <option>2:00 PM</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary booking-next" data-next="4">Next →</button>
+                </div>
+                <div class="booking-form-step" id="bookStep4">
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" class="form-input" placeholder="Full Name" id="bookName">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" class="form-input" placeholder="+91 XXXXX XXXXX" id="bookPhone">
+                    </div>
+                    <button class="btn btn-primary booking-submit">Submit Booking ✓</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-left">
+                <a href="index.html" class="footer-logo">
+                    <svg class="logo-icon" viewBox="0 0 40 40" fill="none"><path d="M20 4C16 4 13 7 12 10C11 13 10 18 12 24C14 30 17 35 20 36C23 35 26 30 28 24C30 18 29 13 28 10C27 7 24 4 20 4Z" fill="#6B2D3F"/><path d="M20 4C18 4 15.5 6 14.5 8.5C16 7 18 6.5 20 7C22 6.5 24 7 25.5 8.5C24.5 6 22 4 20 4Z" fill="#D4AF37" opacity="0.6"/></svg>
+                    <span class="logo-text">Elite Dental Clinic</span>
+                </a>
+                <p class="footer-copy">© Copyright 2025 Elite Dental Clinic. All rights reserved.</p>
+            </div>
+            <div class="footer-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+            <div class="footer-socials">
+                <a href="#" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                <a href="#" class="social-link" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+                <a href="#" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/></svg></a>
+                <a href="#" class="social-link" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="services.js"></script>
+
+    <!-- ============ STICKY MOBILE CTA ============ -->
+    <div class="sticky-cta-bar">
+        <a href="tel:+919876543210" class="sticky-btn sticky-call">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Call Now</span>
+        </a>
+        <a href="https://wa.me/919876543210" class="sticky-btn sticky-wa" target="_blank">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <span>WhatsApp</span>
+        </a>
+    </div>
+
+</body>
+
+</html>

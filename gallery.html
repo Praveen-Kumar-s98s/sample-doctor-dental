@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery — Elite Dental | Smiles We've Transformed</title>
+    <meta name="description"
+        content="Browse our gallery of smile transformations, patient testimonials, and clinic tours. See real results from Elite Dental's expert treatments.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="gallery.css">
+</head>
+
+<body>
+
+    <!-- BG Shapes -->
+    <div class="bg-shapes" aria-hidden="true">
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        <div class="bg-shape shape-3"></div>
+        <svg class="floating-tooth tooth-1" viewBox="0 0 80 100" fill="none"><path d="M40 5C30 5 22 12 20 18C18 24 16 35 20 50C24 65 32 80 40 85C48 80 56 65 60 50C64 35 62 24 60 18C58 12 50 5 40 5Z" fill="#D4AF37" opacity="0.2"/></svg>
+        <svg class="floating-tooth tooth-2" viewBox="0 0 80 100" fill="none"><path d="M40 5C30 5 22 12 20 18C18 24 16 35 20 50C24 65 32 80 40 85C48 80 56 65 60 50C64 35 62 24 60 18C58 12 50 5 40 5Z" fill="#FFC8A2" opacity="0.18"/></svg>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none"><path d="M20 4C16 4 13 7 12 10C11 13 10 18 12 24C14 30 17 35 20 36C23 35 26 30 28 24C30 18 29 13 28 10C27 7 24 4 20 4Z" fill="#6B2D3F"/><path d="M20 4C18 4 15.5 6 14.5 8.5C16 7 18 6.5 20 7C22 6.5 24 7 25.5 8.5C24.5 6 22 4 20 4Z" fill="#D4AF37" opacity="0.6"/></svg>
+                <span class="logo-text">ELITE <span class="logo-dental">DENTAL</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="index.html#contact" class="btn-book-nav">Book Now</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- ============ GALLERY HERO ============ -->
+    <section class="gallery-hero" id="gallery-hero">
+        <div class="section-container">
+            <div class="gallery-hero-content reveal">
+                <div class="hero-badge"><span class="badge-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></span><span class="badge-text">OUR GALLERY</span></div>
+                <h1 class="gallery-hero-heading">
+                    <span class="gradient-text-animated">Smiles</span> We've <span class="gold-highlight">Transformed</span>
+                </h1>
+                <p class="gallery-hero-sub">Real results from our happy patients — see the transformations for yourself</p>
+                <div class="shutter-effect">
+                    <div class="shutter-blade s1"></div>
+                    <div class="shutter-blade s2"></div>
+                    <div class="shutter-blade s3"></div>
+                    <div class="shutter-blade s4"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CATEGORY FILTER ============ -->
+    <section class="filter-section">
+        <div class="section-container">
+            <div class="filter-tabs" id="galleryFilterTabs">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="smile">Smile Makeovers</button>
+                <button class="filter-tab" data-filter="implant">Implants</button>
+                <button class="filter-tab" data-filter="veneer">Veneers</button>
+                <button class="filter-tab" data-filter="whitening">Whitening</button>
+                <button class="filter-tab" data-filter="clinic">Clinic</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ MASONRY GALLERY GRID ============ -->
+    <section class="gallery-grid-section" id="gallery-grid">
+        <div class="section-container">
+            <div class="masonry-grid" id="masonryGrid">
+
+                <div class="gallery-item" data-category="smile" data-title="Complete Smile Makeover" data-date="March 2025" data-index="0">
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #f5e6d0, #e8d5be); height: 280px;">
+                        <div class="gallery-placeholder"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg> Full Smile Makeover</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Smile Makeover</span>
+                        <span class="gallery-date">March 2025</span>
+                        <div class="gallery-heart">♡</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="whitening" data-title="Professional Whitening" data-date="Feb 2025" data-index="1">
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #faf3e8, #f0e8da); height: 220px;">
+                        <div class="gallery-placeholder"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg> Teeth Whitening</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Whitening</span>
+                        <span class="gallery-date">Feb 2025</span>
+                        <div class="gallery-heart">♡</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="implant" data-title="Single Tooth Implant" data-date="Jan 2025" data-index="2">
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #e8ddd0, #d8cdbf); height: 300px;">
+                        <div class="gallery-placeholder"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6c-2-2-5-2-7 0a5.15 5.15 0 0 0-1 6.5c1 1.5 2 3.5 2 5.5v2a1 1 0 0 0 1 1h2.5a.5.5 0 0 0 .5-.5V17a2 2 0 0 1 4 0v3.5a.5.5 0 0 0 .5.5H17a1 1 0 0 0 1-1v-2c0-2 1-4 2-5.5a5.15 5.15 0 0 0-1-6.5c-2-2-5-2-7 0z"/></svg> Dental Implant</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Implant</span>
+                        <span class="gallery-date">Jan 2025</span>
+                        <div class="gallery-heart">♡</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="veneer" data-title="Porcelain Veneers" data-date="Dec 2024" data-index="3">
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #f2e8d8, #e5dac8); height: 250px;">
+                        <div class="gallery-placeholder"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13"/><path d="M13 3l3 6-4 13"/></svg> Porcelain Veneers</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Veneers</span>
+                        <span class="gallery-date">Dec 2024</span>
+                        <div class="gallery-heart">♡</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="clinic" data-title="Reception Area" data-date="2024" data-index="4">
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #6B2D3F, #8A3D54); height: 260px;">
+                        <div class="gallery-placeholder" style="color: #FFF9F0;"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/><path d="M12 7v6"/><path d="M9 10h6"/></svg> Reception</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Clinic</span>
+                        <span class="gallery-date">2024</span>
+                        <div class="gallery-heart">♡</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="smile" data-title="Braces Transformation" data-date="Nov 2024" data-index="5">
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #f0e5d5, #e2d7c5); height: 320px;">
+                        <div class="gallery-placeholder"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5.8 11.3 2 22l10.7-3.79M4 3h.01M22 8h.01M15 2h.01M22 20h.01"/></svg> Braces Result</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Smile Makeover</span>
+                        <span class="gallery-date">Nov 2024</span>
+                        <div class="gallery-heart">♡</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="whitening" data-title="Zoom Whitening" data-date="Oct 2024" data-index="6">
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #faf5ec, #f2ece2); height: 240px;">
+                        <div class="gallery-placeholder"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg> Zoom Whitening</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Whitening</span>
+                        <span class="gallery-date">Oct 2024</span>
+                        <div class="gallery-heart">♡</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="implant" data-title="Full Arch Implants" data-date="Sep 2024" data-index="7">
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #e5dad0, #d5cabf); height: 280px;">
+                        <div class="gallery-placeholder"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6c-2-2-5-2-7 0a5.15 5.15 0 0 0-1 6.5c1 1.5 2 3.5 2 5.5v2a1 1 0 0 0 1 1h2.5a.5.5 0 0 0 .5-.5V17a2 2 0 0 1 4 0v3.5a.5.5 0 0 0 .5.5H17a1 1 0 0 0 1-1v-2c0-2 1-4 2-5.5a5.15 5.15 0 0 0-1-6.5c-2-2-5-2-7 0z"/></svg> Full Arch</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Implant</span>
+                        <span class="gallery-date">Sep 2024</span>
+                        <div class="gallery-heart">♡</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="clinic" data-title="Treatment Room" data-date="2024" data-index="8">
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #3A2C29, #5a4440); height: 260px;">
+                        <div class="gallery-placeholder" style="color: #FFF9F0;"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5h-5C5.6 22 4.5 20.9 4.5 19.5V2M8.5 2h6M14.5 16h-6M10.5 6h-2M10.5 10h-2M20.5 18a2.5 2.5 0 0 1-5 0v-4.5h5V18z"/></svg> Treatment Room</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Clinic</span>
+                        <span class="gallery-date">2024</span>
+                        <div class="gallery-heart">♡</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="veneer" data-title="Composite Veneers" data-date="Aug 2024" data-index="9">
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #f0e5d5, #e5dac8); height: 290px;">
+                        <div class="gallery-placeholder"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13"/><path d="M13 3l3 6-4 13"/></svg> Composite Veneers</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Veneers</span>
+                        <span class="gallery-date">Aug 2024</span>
+                        <div class="gallery-heart">♡</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="smile" data-title="Gap Closure" data-date="Jul 2024" data-index="10">
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #f5ece0, #e8dfd0); height: 240px;">
+                        <div class="gallery-placeholder"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg> Gap Closure</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Smile Makeover</span>
+                        <span class="gallery-date">Jul 2024</span>
+                        <div class="gallery-heart">♡</div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="clinic" data-title="Waiting Lounge" data-date="2024" data-index="11">
+                    <div class="gallery-img" style="background: linear-gradient(135deg, #8A3D54, #6B2D3F); height: 270px;">
+                        <div class="gallery-placeholder" style="color: #FFF9F0;"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg> Waiting Lounge</div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Clinic</span>
+                        <span class="gallery-date">2024</span>
+                        <div class="gallery-heart">♡</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-backdrop"></div>
+        <button class="lightbox-close" id="lightboxClose">✕</button>
+        <button class="lightbox-prev" id="lightboxPrev">‹</button>
+        <button class="lightbox-next" id="lightboxNext">›</button>
+        <div class="lightbox-content">
+            <div class="lightbox-img-wrap" id="lightboxImgWrap">
+                <!-- Dynamic content -->
+            </div>
+            <div class="lightbox-info">
+                <span class="lightbox-title" id="lightboxTitle"></span>
+                <span class="lightbox-counter" id="lightboxCounter"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ VIDEO TESTIMONIALS ============ -->
+    <section class="video-section" id="videos">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <h2 class="section-title gradient-text-animated">Patient Testimonials</h2>
+                <p class="section-subtitle">Hear directly from our happy patients</p>
+            </div>
+
+            <div class="video-grid">
+                <div class="video-card reveal" id="videoCard1">
+                    <div class="video-thumb" style="background: linear-gradient(135deg, var(--burgundy), var(--burgundy-light));">
+                        <div class="video-play-btn">
+                            <div class="video-play-ring"></div>
+                            <svg viewBox="0 0 24 24" fill="#FFF9F0" width="28" height="28"><path d="M8 5v14l11-7z"/></svg>
+                        </div>
+                        <div class="video-thumb-info">
+                            <span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Sneha R.</span>
+                            <span class="video-treatment">Teeth Whitening</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-card reveal" id="videoCard2">
+                    <div class="video-thumb" style="background: linear-gradient(135deg, var(--brown), #5a4440);">
+                        <div class="video-play-btn">
+                            <div class="video-play-ring"></div>
+                            <svg viewBox="0 0 24 24" fill="#FFF9F0" width="28" height="28"><path d="M8 5v14l11-7z"/></svg>
+                        </div>
+                        <div class="video-thumb-info">
+                            <span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Vikram P.</span>
+                            <span class="video-treatment">Dental Implants</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-card reveal" id="videoCard3">
+                    <div class="video-thumb" style="background: linear-gradient(135deg, #8A3D54, var(--burgundy));">
+                        <div class="video-play-btn">
+                            <div class="video-play-ring"></div>
+                            <svg viewBox="0 0 24 24" fill="#FFF9F0" width="28" height="28"><path d="M8 5v14l11-7z"/></svg>
+                        </div>
+                        <div class="video-thumb-info">
+                            <span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Ananya M.</span>
+                            <span class="video-treatment">Smile Makeover</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Player Modal -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-backdrop"></div>
+        <div class="video-modal-content">
+            <button class="video-modal-close" id="videoModalClose">✕</button>
+            <div class="video-placeholder-inner">
+                <span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span>
+                <p>Patient Testimonial Video</p>
+                <small>Video would play here</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ 360° CLINIC TOUR ============ -->
+    <section class="tour360-section" id="tour360">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <h2 class="section-title gradient-text-animated">360° Clinic Tour</h2>
+                <p class="section-subtitle">Explore our modern facilities virtually</p>
+            </div>
+
+            <div class="tour360-container reveal">
+                <div class="tour360-view" style="background: linear-gradient(135deg, var(--burgundy), var(--brown));">
+                    <div class="tour360-overlay">
+                        <div class="tour360-compass">
+                            <div class="compass-ring"></div>
+                            <span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></span>
+                        </div>
+                        <p class="tour360-label">Interactive 360° View</p>
+                        <div class="tour360-hotspots">
+                            <div class="hotspot" data-room="Reception" style="top: 40%; left: 20%;">
+                                <div class="hotspot-dot"></div>
+                                <span class="hotspot-label">Reception</span>
+                            </div>
+                            <div class="hotspot" data-room="Treatment Room 1" style="top: 30%; left: 55%;">
+                                <div class="hotspot-dot"></div>
+                                <span class="hotspot-label">Treatment Room</span>
+                            </div>
+                            <div class="hotspot" data-room="Consultation Room" style="top: 60%; left: 40%;">
+                                <div class="hotspot-dot"></div>
+                                <span class="hotspot-label">Consultation</span>
+                            </div>
+                            <div class="hotspot" data-room="Sterilization" style="top: 50%; left: 75%;">
+                                <div class="hotspot-dot"></div>
+                                <span class="hotspot-label">Sterilization</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ AWARDS & CERTIFICATIONS ============ -->
+    <section class="awards-section" id="awards">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <h2 class="section-title gradient-text-animated">Awards & Certifications</h2>
+                <p class="section-subtitle">Our commitment to excellence, recognized</p>
+            </div>
+
+            <div class="awards-grid">
+                <div class="award-card reveal">
+                    <div class="award-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>
+                    <h3>Best Dental Clinic 2022</h3>
+                    <p>Regional Health Board</p>
+                </div>
+                <div class="award-card reveal">
+                    <div class="award-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                    <h3>Patient Care Excellence</h3>
+                    <p>National Dental Assoc. 2023</p>
+                </div>
+                <div class="award-card reveal">
+                    <div class="award-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M9 14h6"/><path d="M9 18h6"/><path d="M9 10h6"/></svg></div>
+                    <h3>ISO 9001:2015</h3>
+                    <p>Quality Management</p>
+                </div>
+                <div class="award-card reveal">
+                    <div class="award-icon"><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></div>
+                    <h3>Innovation Award 2024</h3>
+                    <p>State Dental Conference</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta-section">
+        <div class="section-container">
+            <div class="cta-box reveal">
+                <div class="cta-floating-el el-1"></div>
+                <div class="cta-floating-el el-2"></div>
+                <h2 class="cta-heading">Ready for Your Transformation?</h2>
+                <p class="cta-desc">Book a before & after consultation and start your smile journey today.</p>
+                <a href="index.html#contact" class="btn btn-primary cta-btn">
+                    <span><svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span> Book Consultation <span class="btn-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <a href="index.html" class="footer-logo">
+                    <svg class="logo-icon" viewBox="0 0 40 40" fill="none"><path d="M20 4C16 4 13 7 12 10C11 13 10 18 12 24C14 30 17 35 20 36C23 35 26 30 28 24C30 18 29 13 28 10C27 7 24 4 20 4Z" fill="#6B2D3F"/><path d="M20 4C18 4 15.5 6 14.5 8.5C16 7 18 6.5 20 7C22 6.5 24 7 25.5 8.5C24.5 6 22 4 20 4Z" fill="#D4AF37" opacity="0.6"/></svg>
+                    <span class="logo-text">Elite Dental Clinic</span>
+                </a>
+                <p class="footer-copy">© Copyright 2025 Elite Dental Clinic. All rights reserved.</p>
+            </div>
+            <div class="footer-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+            <div class="footer-socials">
+                <a href="#" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                <a href="#" class="social-link" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+                <a href="#" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/></svg></a>
+                <a href="#" class="social-link" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="gallery.js"></script>
+
+    <!-- ============ STICKY MOBILE CTA ============ -->
+    <div class="sticky-cta-bar">
+        <a href="tel:+919876543210" class="sticky-btn sticky-call">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Call Now</span>
+        </a>
+        <a href="https://wa.me/919876543210" class="sticky-btn sticky-wa" target="_blank">
+            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <span>WhatsApp</span>
+        </a>
+    </div>
+
+</body>
+
+</html>
